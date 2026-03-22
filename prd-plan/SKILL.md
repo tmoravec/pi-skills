@@ -1,6 +1,6 @@
 ---
-name: plan
-description: Create an implementation plan for a feature/task. Gathers context, plans implementation, breaks into TODOs, outlines testing, and writes to a markdown file ready for /skill:implement.
+name: prd-plan
+description: Create an implementation plan for a feature/task. Gathers context, plans implementation, breaks into TODOs, outlines testing, and writes to a markdown file ready for /implement.
 ---
 
 # Planning Skill
@@ -12,8 +12,8 @@ Create a detailed implementation plan for a given task or feature.
 Provide the task description or feature request as an argument:
 
 ```
-/skill:plan "Add user authentication with JWT tokens"
-/skill:plan "Create a React component library"
+/prd-plan "Add user authentication with JWT tokens"
+/prd-plan "Create a React component library"
 ```
 
 ## Instructions
@@ -29,7 +29,7 @@ First, explore the codebase to understand:
 - **Code conventions**: Observe naming patterns, file organization, and coding styles
 - **Testing setup**: Check existing test frameworks, patterns, and TDD conventions used in the project
 
-Use `ls`, `find`, `grep`, and `read` tools to explore the codebase thoroughly.
+Use the `Glob`, `Grep`, and `Read` tools to explore the codebase thoroughly.
 
 ### 2. High-Level Plan
 
@@ -78,7 +78,7 @@ Outline the TDD workflow for this feature:
 - **Edge cases**: Identify boundary conditions and error scenarios to test
 - **Mock/stub strategy**: How to handle external dependencies in tests
 
-### 5. Testing Outline (Verification)
+### 6. Testing Outline (Verification)
 
 After implementation, verify correctness with:
 - **Unit tests**: All tests should already be written (TDD)
@@ -86,7 +86,7 @@ After implementation, verify correctness with:
 - **End-to-end tests**: If applicable, user flow testing
 - **Manual testing**: Steps to verify manually if needed
 
-### 5. Output
+### 7. Output
 
 Write the complete plan to a markdown file at `plans/<feature-name>.md` (use kebab-case for the filename).
 

@@ -12,9 +12,9 @@ Perform a thorough code review for a given file, directory, or set of changes.
 Provide a file path, directory, or a description of what to review:
 
 ```
-/skill:codereview src/auth/login.ts
-/skill:codereview src/components/
-/skill:codereview "recent changes in the payment module"
+/codereview src/auth/login.ts
+/codereview src/components/
+/codereview "recent changes in the payment module"
 ```
 
 ## Instructions
@@ -34,7 +34,7 @@ Determine what to review based on the argument:
 Before reviewing, understand the broader context:
 - **Purpose**: What is this code supposed to do?
 - **Dependencies**: What does it import or rely on?
-- **Callers**: How and where is this code used? (`grep` or similar for usages)
+- **Callers**: How and where is this code used? (use the `Grep` tool to find usages)
 - **Tests**: Are there existing tests? Read them to understand expected behaviour.
 - **Conventions**: Observe the coding style and patterns used elsewhere in the project.
 

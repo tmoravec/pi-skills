@@ -1,6 +1,6 @@
 ---
 name: review-plan
-description: Review an implementation plan created by /skill:plan. Validates the plan for correctness, completeness, feasibility, and actionability so that /skill:implement can execute it successfully.
+description: Review an implementation plan created by /prd-plan. Validates the plan for correctness, completeness, feasibility, and actionability so that /implement can execute it successfully.
 ---
 
 # Plan Review Skill
@@ -12,13 +12,13 @@ Review an implementation plan to catch problems **before** implementation begins
 Provide the plan file path or name:
 
 ```
-/skill:review-plan plans/user-authentication.md
-/skill:review-plan user-authentication
+/review-plan plans/user-authentication.md
+/review-plan user-authentication
 ```
 
 ## Why This Exists
 
-A plan is the contract between the planner and the implementer. A flawed plan leads to wasted work, wrong code, or an incomplete feature. This review acts as a quality gate between `/skill:plan` and `/skill:implement`.
+A plan is the contract between the planner and the implementer. A flawed plan leads to wasted work, wrong code, or an incomplete feature. This review acts as a quality gate between `/prd-plan` and `/implement`.
 
 ## Instructions
 
@@ -57,7 +57,7 @@ Assess each of the following dimensions. For every issue found, note it with a s
 
 #### 3c. TODO Quality
 
-This is the most important section. The TODO list is what `/skill:implement` will execute line by line.
+This is the most important section. The TODO list is what `/implement` will execute line by line.
 
 **Actionability**: Each TODO must be concrete enough that an implementer can start writing code immediately. Flag any TODO that is vague, hand-wavy, or requires the implementer to make significant design decisions.
 
@@ -96,7 +96,7 @@ This is the most important section. The TODO list is what `/skill:implement` wil
 
 #### 3g. Structural Conformance
 
-Does the plan follow the expected template that `/skill:implement` relies on?
+Does the plan follow the expected template that `/implement` relies on?
 
 Required sections:
 - Original Request
@@ -181,7 +181,7 @@ Steps that should be added to the TODO list:
 
 ## Recommendations
 
-[Prioritised list of changes the planner should make before handing this to `/skill:implement`.]
+[Prioritised list of changes the planner should make before handing this to `/implement`.]
 ```
 
 After writing the review file, print its path and the **Verdict** section.

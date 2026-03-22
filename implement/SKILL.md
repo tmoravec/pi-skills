@@ -1,36 +1,29 @@
 ---
 name: implement
-description: Implement a plan from a markdown file created by /skill:plan. Reads the plan, executes TODO items, and implements the feature step by step.
+description: Implement a plan from a markdown file created by /prd-plan. Reads the plan, executes TODO items, and implements the feature step by step.
 ---
 
 # Implementation Skill
 
-Execute an implementation plan created by the `/skill:plan` command.
+Execute an implementation plan created by the `/prd-plan` command.
 
 ## Usage
 
 Provide the plan file path or name as an argument:
 
 ```
-/skill:implement plans/user-authentication.md
-/skill:implement user-authentication
-/skill:implement ./my-plan.md
+/implement plans/user-authentication.md
+/implement user-authentication
+/implement ./my-plan.md
 ```
 
 ## Instructions
 
-This skill executes an implementation plan created by `/skill:plan`. Follow these steps:
+This skill executes an implementation plan created by `/prd-plan`. Follow these steps:
 
 ### 1. Load the Plan
 
-If a file path is provided, read it directly. If just a name is provided, look for `plans/<name>.md`.
-
-```bash
-# Try to locate the plan file
-read <provided_path_or_name>
-# or
-read plans/<name>.md
-```
+If a file path is provided, use the `Read` tool to read it directly. If just a name is provided, read `plans/<name>.md`.
 
 ### 2. Validate the Plan
 
@@ -90,9 +83,9 @@ Provide a summary of:
 **Usage Examples:**
 
 ```
-/skill:implement plans/user-authentication.md
-/skill:implement user-authentication
-/skill:implement ./my-plan.md
+/implement plans/user-authentication.md
+/implement user-authentication
+/implement ./my-plan.md
 ```
 
 Start by reading the plan file and confirming the first TODO item to execute.
