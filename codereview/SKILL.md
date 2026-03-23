@@ -5,7 +5,7 @@ description: Review code for quality, correctness, security, and maintainability
 
 # Code Review Skill
 
-Perform a thorough code review for a given file, directory, or set of changes.
+Perform a thorough code review for a given file, directory, or set of changes. Do not make any changes or fix anything, only provide the code review as instructed below.
 
 ## Usage
 
